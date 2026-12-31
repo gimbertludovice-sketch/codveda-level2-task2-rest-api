@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codveda | GitHub User Finder (REST API)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Developed by Gimbert Ludovice | Codveda Front-End Internship (Level 2 - Task 2) -->
+
+  <main class="app">
+    <header class="header">
+      <div class="logo">Cod<span>veda</span></div>
+      <span class="badge">Level 2 • Task 2</span>
+      <h1>GitHub Developer Finder</h1>
+      <p>Search GitHub profiles in real time using the GitHub REST API with debounced search.</p>
+    </header>
+
+    <section class="search-box">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search GitHub username (e.g., torvalds, octocat, gimbert)..."
+        autocomplete="off"
+      />
+      <select id="sortSelect" aria-label="Sort results">
+        <option value="">Best Match</option>
+        <option value="followers">Most Followers</option>
+        <option value="repositories">Most Repositories</option>
+      </select>
+    </section>
+
+    <div id="status" class="status" hidden></div>
+
+    <section id="results" class="grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Codveda Technology • Built by Gimbert Ludovice</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
